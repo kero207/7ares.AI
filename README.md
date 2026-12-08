@@ -1,124 +1,238 @@
+
 <p align="center">
   <img
-    width="900"
-    alt="machine-learning-banner"
-    src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUybmgxMW1qaGR2NjYxMXBlYjZvbnEza2I4bWU3eXJ5YXpzcTU5NTV1diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7bu8wWbyQyingb6M/giphy.gif"
+    src="7ares_AI_Roadmap.png"
+    alt="7ares AI Project Roadmap"
+    width="100%"
   />
 </p>
 
-<h1>7ares AI Team</h1>
+<h1 align="center">7ares AI Team</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&color=007ACC&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;Exploring+Computer+Vision+and+Deep+Learning;Developing+AI+Powered+Surveillance+Systems;Turning+Data+into+Intelligent+Solutions;From+Machine+Learning+to+Real+World+AI" />
+  Building intelligent surveillance systems using computer vision and deep learning.
 </p>
 
-<p style="font-size:24px; line-height:1.8;">
-Kerolles Abo alnasr Kamal<br>
-Pavly Wageh Gerges<br>
-Peter Ehap<br>
-Amira Hany<br>
-Youstina Khalil<br>
+<h2>Team Members</h2>
 
----
-
-<h1>Project Overview</h1>
-
-<p>
-This project is a smart surveillance system that detects critical events in real time using computer vision and deep learning. It includes three modules: fire detection, violence detection, and edge-fall detection.
-</p>
-
-<p>
-The fire and violence modules identify dangerous situations using object and action detection models. The edge-fall module uses person detection, object tracking, and a virtual boundary placed along a physical edge in the camera view. It tracks each person’s feet and analyzes their movement near the boundary. If a person crosses the boundary and leaves the expected area or moves downward suddenly, the system generates a professional edge-fall alert.
-</p>
-
-<p>
-Together, these modules provide an intelligent solution for detecting potential hazards and emergencies.
-</p>
-
----
-
-<h1>Tools & Technologies</h1>
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img alt="NumPy" src="https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img alt="Pandas" src="https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img alt="Matplotlib" src="https://img.shields.io/badge/-Matplotlib-11557C?style=for-the-badge"/>
-  <img alt="Seaborn" src="https://img.shields.io/badge/-Seaborn-4C8CBF?style=for-the-badge"/>
-  <img alt="Scikit Learn" src="https://img.shields.io/badge/-Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img alt="TensorFlow" src="https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img alt="PyTorch" src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
-
-<p>
-  •
-  <strong>Computer Vision (CV)</strong> •
-  <strong>Convolutional Neural Networks (CNN)</strong> •
-  <strong>Deep Learning</strong> •
-  <strong>Natural Language Processing (NLP)</strong> •
-  <strong>Retrieval-Augmented Generation (RAG)</strong>
-</p>
-
----
-
-Methodology
-
-<ul style="font-size:18px; line-height:1.8;">
-  <li><strong>1. Data Collection</strong> → Collected and organized image and video datasets for fire detection, violence detection, and edge-fall detection.</li>
-  <li><strong>2. Data Cleaning and Annotation</strong> → Removed corrupted or irrelevant samples, checked annotation quality, and prepared labels according to each detection task.</li>
-  <li><strong>3. Data Preprocessing</strong> → Resized images, normalized pixel values when required, converted data into the appropriate format, and prepared video frames for model input.</li>
-  <li><strong>4. Data Augmentation</strong> → Applied suitable transformations, such as flipping, rotation, cropping, and brightness adjustments, to improve robustness and reduce overfitting where appropriate.</li>
-  <li><strong>5. Dataset Splitting</strong> → Divided the data into training, validation, and test sets while preventing data leakage, especially between frames from the same video.</li>
-  <li><strong>6. Model Development</strong> → Developed and configured computer vision models for fire detection and violence detection, along with person detection and object tracking for edge-fall detection.</li>
-  <li><strong>7. Training and Validation</strong> → Trained the applicable models and monitored validation performance to select suitable configurations and identify overfitting.</li>
-  <li><strong>8. Model Evaluation</strong> → Evaluated detection performance using appropriate metrics, including precision, recall, F1-score, and mAP where applicable, along with false alarm analysis.</li>
-  <li><strong>9. Tracking and Event Logic</strong> → Integrated person tracking and virtual boundary analysis to detect potentially dangerous movements near edges and trigger alerts based on defined conditions.</li>
-  <li><strong>10. System Integration</strong> → Integrated the detection models, tracking logic, event processing, and alert generation into a unified surveillance pipeline.</li>
-  <li><strong>11. Testing and Optimization</strong> → Tested the system on different scenarios and video conditions, and optimized inference speed, resource usage, and detection reliability.</li>
-  <li><strong>12. MLOps and Production Deployment</strong> → Applied MLOps practices to manage model versioning, experiment tracking, reproducible training pipelines, model evaluation, and deployment workflows. Planned automated testing, model monitoring, performance tracking, data and model drift detection, and continuous integration and delivery (CI/CD) to support reliable production deployment and ongoing model maintenance.</li>
+<ul>
+  <li>Kerolles Abo alnasr Kamal</li>
+  <li>Pavly Wageh Gerges</li>
+  <li>Peter Ehap</li>
+  <li>Amira Hany</li>
+  <li>Youstina Khalil</li>
 </ul>
 
----
-
-<h1>How to Use</h1>
-
-<div>
-  <h3>• Explore the Dataset</h3>
-  <p>
-  Open the dataset files and explore the available features and target variables.
-  </p>
-
-  <h3>• Run Python Notebooks</h3>
-
-  <p>Ensure you have installed the required packages:</p>
-
-  <pre><code>pip install numpy pandas matplotlib seaborn scikit-learn jupyter</code></pre>
-
-  <h3>• Run the Machine Learning Models</h3>
-
-  <p>
-  Open the Jupyter notebooks and run the preprocessing, training, evaluation,
-  and optimization steps.
-  </p>
-
-  <p>
-  ⚠ <strong>Important:</strong> Some file paths may need adjustment depending on your local setup.
-  </p>
-</div>
+<p>
+  <strong>Under the supervision of:</strong><br>
+  Eng. Mohamed Abo Shosha
+</p>
 
 ---
 
-<h1>Project Link</h1>
+<h2>Project Overview</h2>
 
-- [Google Drive Folder](https://drive.google.com/drive/folders/1nJA8oBAAJ-Ir63alAvJKUeM3un5LP371?usp=drive_link)
+<p>
+7ares AI is an AI-powered surveillance system designed to help schools identify potentially dangerous situations and improve student safety.
+</p>
 
----
+<p>
+The system consists of three main computer vision modules:
+</p>
 
-<h1>LinkedIn Profiles</h1>
+<ul>
+  <li><strong>Fire Detection:</strong> Detects fire and smoke in images and video streams.</li>
+  <li><strong>Violence Detection:</strong> Identifies violent activities and potentially harmful incidents.</li>
+  <li><strong>Falling Detection:</strong> Detects fall-related events using a person detection and tracking approach with virtual boundary analysis.</li>
+</ul>
 
-- [Kerolles Abo alnasr](https://www.linkedin.com/in/kerolles-abo-alnasr)
-- [Pavly Wageh](https://www.linkedin.com/in/pavly-w-4841b5337?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- [Peter Ehap](https://www.linkedin.com/in/peter-ehab-2419282a9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- [Amira Hany](https://www.linkedin.com/in/amira-hany-525265306?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- [Youstina Khalil](https://www.linkedin.com/in/youstina-khalil-7a7b17255?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+<p>
+The web application accepts image and video uploads for analysis. The system is also connected to Telegram to deliver alerts when relevant events are detected.
+</p>
+
+<h2>System Modules</h2>
+
+<h3>1. Fire and Smoke Detection</h3>
+
+<p>
+The fire detection module uses a YOLO-based object detection model to identify fire and smoke in visual data.
+</p>
+
+<h3>2. Violence Detection</h3>
+
+<p>
+The violence detection module analyzes visual data to identify violent activities and distinguish them from normal situations.
+</p>
+
+<h3>3. Falling Detection</h3>
+
+<p>
+The falling detection module uses YOLOv8m to detect people and analyze their movement near a virtual boundary. It tracks the person's position and evaluates movement patterns to identify potential fall events.
+</p>
+
+<h2>Model Performance</h2>
+
+<h3>Fire and Smoke Detection</h3>
+
+<table>
+  <tr>
+    <th>Metric</th>
+    <th>Result</th>
+  </tr>
+  <tr>
+    <td>Precision</td>
+    <td>0.775</td>
+  </tr>
+  <tr>
+    <td>Recall</td>
+    <td>0.691</td>
+  </tr>
+  <tr>
+    <td>mAP50</td>
+    <td>0.759</td>
+  </tr>
+  <tr>
+    <td>mAP50-95</td>
+    <td>0.438</td>
+  </tr>
+</table>
+
+<h3>Falling Detection - YOLOv8m</h3>
+
+<table>
+  <tr>
+    <th>Metric</th>
+    <th>Result</th>
+  </tr>
+  <tr>
+    <td>Precision</td>
+    <td>0.768</td>
+  </tr>
+  <tr>
+    <td>Recall</td>
+    <td>0.705</td>
+  </tr>
+  <tr>
+    <td>mAP50</td>
+    <td>0.710</td>
+  </tr>
+  <tr>
+    <td>mAP50-95</td>
+    <td>0.457</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Class</th>
+    <th>mAP50</th>
+    <th>mAP50-95</th>
+  </tr>
+  <tr>
+    <td>Fall</td>
+    <td>0.686</td>
+    <td>0.430</td>
+  </tr>
+  <tr>
+    <td>No-fall</td>
+    <td>0.734</td>
+    <td>0.483</td>
+  </tr>
+</table>
+
+<h3>Violence Detection</h3>
+
+<table>
+  <tr>
+    <th>Metric</th>
+    <th>Result</th>
+  </tr>
+  <tr>
+    <td>Recall</td>
+    <td>0.949</td>
+  </tr>
+  <tr>
+    <td>False Positive Rate</td>
+    <td>0.101</td>
+  </tr>
+  <tr>
+    <td>AUC</td>
+    <td>0.977</td>
+  </tr>
+  <tr>
+    <td>F1-score</td>
+    <td>0.930</td>
+  </tr>
+</table>
+
+<h2>Tools and Technologies</h2>
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="YOLO" src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge"/>
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer_Vision-007ACC?style=for-the-badge"/>
+  <img alt="Deep Learning" src="https://img.shields.io/badge/Deep_Learning-6A1B9A?style=for-the-badge"/>
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</p>
+
+<h2>Development Methodology</h2>
+
+<ol>
+  <li><strong>Data Collection:</strong> Gathering image and video datasets for the three detection tasks.</li>
+  <li><strong>Data Preparation:</strong> Organizing datasets and preparing them for the required computer vision tasks.</li>
+  <li><strong>Data Analysis:</strong> Exploring the datasets and reviewing their labels and distributions.</li>
+  <li><strong>Data Preprocessing:</strong> Preparing images and video data for model training and inference.</li>
+  <li><strong>Model Development:</strong> Developing the fire, violence, and falling detection modules.</li>
+  <li><strong>Model Training:</strong> Training the applicable models and monitoring their performance.</li>
+  <li><strong>Model Evaluation:</strong> Measuring performance using suitable evaluation metrics.</li>
+  <li><strong>System Integration:</strong> Connecting the detection modules with the web application and Telegram alerts.</li>
+  <li><strong>Testing:</strong> Testing the system using image and video inputs.</li>
+  <li><strong>Deployment Preparation:</strong> Preparing the system components for practical use.</li>
+</ol>
+
+<h2>How to Use</h2>
+
+<h3>Explore the Repository</h3>
+
+<p>
+Browse the repository files to access the project documentation, source code, datasets, and model-related files.
+</p>
+
+<h3>Run the Project</h3>
+
+<p>
+Open the relevant project files and follow the setup instructions provided with each module.
+</p>
+
+<p>
+Make sure the required Python packages and model files are available before running the application.
+</p>
+
+<h2>Project Outcomes</h2>
+
+<ul>
+  <li>Three computer vision detection modules.</li>
+  <li>Fire and smoke detection model.</li>
+  <li>Violence detection model.</li>
+  <li>Falling detection model.</li>
+  <li>Web application supporting image and video uploads.</li>
+  <li>Telegram alert integration.</li>
+  <li>Project source code and documentation.</li>
+</ul>
+
+<h2>Project Link</h2>
+
+<ul>
+  <li><a href="https://drive.google.com/drive/folders/1nJA8oBAAJ-Ir63alAvJKUeM3un5LP371?usp=drive_link">Google Drive Folder</a></li>
+</ul>
+
+<h2>LinkedIn Profiles</h2>
+
+<ul>
+  <li><a href="https://www.linkedin.com/in/kerolles-abo-alnasr">Kerolles Abo alnasr</a></li>
+  <li><a href="https://www.linkedin.com/in/pavly-w-4841b5337">Pavly Wageh</a></li>
+  <li><a href="https://www.linkedin.com/in/peter-ehab-2419282a9">Peter Ehap</a></li>
+  <li><a href="https://www.linkedin.com/in/amira-hany-525265306">Amira Hany</a></li>
+  <li><a href="https://www.linkedin.com/in/youstina-khalil-7a7b17255">Youstina Khalil</a></li>
+</ul>
