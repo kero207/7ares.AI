@@ -1,238 +1,204 @@
 
 <p align="center">
   <img
-    src="7ares_AI_Roadmap.png"
-    alt="7ares AI Project Roadmap"
-    width="100%"
+    width="900"
+    alt="machine-learning-banner"
+    src="https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUybmgxMW1qaGR2NjYxMXBlYjZvbnEza2I4bWU3eXJ5YXpzcTU5NTV1diZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7bu8wWbyQyingb6M/giphy.gif"
   />
 </p>
 
 <h1 align="center">7ares AI Team</h1>
 
 <p align="center">
-  Building intelligent surveillance systems using computer vision and deep learning.
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&color=007ACC&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;Exploring+Computer+Vision+and+Deep+Learning;Developing+AI+Powered+Surveillance+Systems;Turning+Data+into+Intelligent+Solutions;From+Machine+Learning+to+Real+World+AI" />
 </p>
 
-<h2>Team Members</h2>
+<h2 align="center">Team Members</h2>
 
-<ul>
-  <li>Kerolles Abo alnasr Kamal</li>
-  <li>Pavly Wageh Gerges</li>
-  <li>Peter Ehap</li>
-  <li>Amira Hany</li>
-  <li>Youstina Khalil</li>
-</ul>
+<p align="center">
+  Kerolles Abo alnasr Kamal<br>
+  Pavly Wageh Gerges<br>
+  Peter Ehap<br>
+  Amira Hany<br>
+  Youstina Khalil
+</p>
 
-<p>
-  <strong>Under the supervision of:</strong><br>
-  Eng. Mohamed Abo Shosha
+<p align="center">
+  <img
+    src="7ares_AI_Roadmap.png"
+    alt="7ares AI Project Roadmap"
+    width="95%"
+  />
 </p>
 
 ---
 
-<h2>Project Overview</h2>
+## Project Overview
 
-<p>
-7ares AI is an AI-powered surveillance system designed to help schools identify potentially dangerous situations and improve student safety.
+**7ares AI** is an AI-powered school safety system designed to help protect students by detecting potentially dangerous incidents through Computer Vision.
+
+The system focuses on three main detection modules:
+
+- Falling Detection
+- Violence Detection
+- Fire and Smoke Detection
+
+The goal is to support early incident detection and provide timely notifications to help school staff respond more quickly.
+
+## System Architecture
+
+The project consists of a web application that connects the detection models with a user-friendly interface.
+
+**Main Components:**
+
+- **Frontend:** HTML
+- **Backend:** FastAPI
+- **AI Modules:** Three Computer Vision detection models
+- **Notifications:** Telegram integration
+
+The current application supports image and video uploads for detection. Integration with existing school CCTV systems is a planned future development.
+
+## Detection Modules
+
+### 1. Falling Detection
+
+This module detects falling incidents to help identify situations where a student may need immediate assistance.
+
+**Model:** YOLOv8m
+
+**Performance:**
+
+| Metric | Score |
+|---|---:|
+| Precision | 0.768 |
+| Recall | 0.705 |
+| mAP50 | 0.710 |
+| mAP50-95 | 0.457 |
+
+**Class Performance:**
+
+| Class | mAP50 | mAP50-95 |
+|---|---:|---:|
+| Fall | 0.686 | 0.430 |
+| No-fall | 0.734 | 0.483 |
+
+### 2. Violence Detection
+
+This module identifies violent incidents to help improve student safety and enable faster intervention.
+
+**Performance:**
+
+| Metric | Score |
+|---|---:|
+| Recall | 0.949 |
+| False Positive Rate (FPR) | 0.101 |
+| AUC | 0.977 |
+| F1-Score | 0.930 |
+
+### 3. Fire and Smoke Detection
+
+This module detects fire and smoke incidents that may represent a safety risk within the school environment.
+
+**Final Model V1 Performance:**
+
+| Metric | Score |
+|---|---:|
+| Precision | 0.775 |
+| Recall | 0.691 |
+| mAP50 | 0.759 |
+| mAP50-95 | 0.438 |
+
+**Class Performance:**
+
+| Class | mAP50-95 |
+|---|---:|
+| Smoke | 0.512 |
+| Fire | 0.364 |
+
+## Web Application
+
+The project includes a web application that allows users to interact with the detection system.
+
+**Current Features:**
+
+- HTML-based user interface.
+- FastAPI backend.
+- Image upload for detection.
+- Video upload for detection.
+- Access to the three detection modules.
+- Display of detection results.
+- Telegram notifications for detected incidents.
+
+## Tools and Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer_Vision-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-<p>
-The system consists of three main computer vision modules:
+## Development Methodology
+
+The project development process follows these main stages:
+
+1. Data Collection
+2. Data Understanding and Exploration
+3. Data Preparation
+4. Data Preprocessing
+5. Model Development
+6. Model Training
+7. Model Evaluation
+8. Performance Analysis
+9. Backend Development
+10. Model Integration
+11. Web Application Development
+12. System Testing
+
+## How to Use
+
+1. Open the 7ares AI web application.
+2. Select the required detection module.
+3. Upload an image or video.
+4. Run the detection process.
+5. Review the detection results.
+6. Receive Telegram notifications for detected incidents.
+
+## Project Outcomes
+
+The project delivers an integrated school safety prototype combining three Computer Vision models with a web application.
+
+It demonstrates how AI-based detection can support the identification of falling incidents, violence, and fire or smoke, while providing notifications through Telegram.
+
+## Future Development
+
+Potential future improvements include:
+
+- Integration with existing school CCTV systems.
+- Support for real-time video monitoring.
+- Further improvement of detection reliability.
+- Enhancements to the notification and response workflow.
+- Testing and evaluation in real school environments.
+
+## Project Link
+
+[Access Project Files on Google Drive](https://drive.google.com/drive/folders/1nJA8oBAAJ-Ir63alAvJKUeM3un5LP371?usp=drive_link)
+
+## LinkedIn Profiles
+
+- **Kerolles Abo alnasr:** [LinkedIn](https://www.linkedin.com/in/kerolles-abo-alnasr)
+- **Pavly Wageh Gerges:** [LinkedIn](https://www.linkedin.com/in/pavly-w-4841b5337?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Peter Ehap:** [LinkedIn](https://www.linkedin.com/in/peter-ehab-2419282a9?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Amira Hany:** [LinkedIn](https://www.linkedin.com/in/amira-hany-525265306?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Youstina Khalil:** [LinkedIn](https://www.linkedin.com/in/youstina-khalil-7a7b17255?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+---
+
+<p align="center">
+  <b>7ares AI Team</b><br>
+  Building AI Solutions for Safer Schools
 </p>
-
-<ul>
-  <li><strong>Fire Detection:</strong> Detects fire and smoke in images and video streams.</li>
-  <li><strong>Violence Detection:</strong> Identifies violent activities and potentially harmful incidents.</li>
-  <li><strong>Falling Detection:</strong> Detects fall-related events using a person detection and tracking approach with virtual boundary analysis.</li>
-</ul>
-
-<p>
-The web application accepts image and video uploads for analysis. The system is also connected to Telegram to deliver alerts when relevant events are detected.
-</p>
-
-<h2>System Modules</h2>
-
-<h3>1. Fire and Smoke Detection</h3>
-
-<p>
-The fire detection module uses a YOLO-based object detection model to identify fire and smoke in visual data.
-</p>
-
-<h3>2. Violence Detection</h3>
-
-<p>
-The violence detection module analyzes visual data to identify violent activities and distinguish them from normal situations.
-</p>
-
-<h3>3. Falling Detection</h3>
-
-<p>
-The falling detection module uses YOLOv8m to detect people and analyze their movement near a virtual boundary. It tracks the person's position and evaluates movement patterns to identify potential fall events.
-</p>
-
-<h2>Model Performance</h2>
-
-<h3>Fire and Smoke Detection</h3>
-
-<table>
-  <tr>
-    <th>Metric</th>
-    <th>Result</th>
-  </tr>
-  <tr>
-    <td>Precision</td>
-    <td>0.775</td>
-  </tr>
-  <tr>
-    <td>Recall</td>
-    <td>0.691</td>
-  </tr>
-  <tr>
-    <td>mAP50</td>
-    <td>0.759</td>
-  </tr>
-  <tr>
-    <td>mAP50-95</td>
-    <td>0.438</td>
-  </tr>
-</table>
-
-<h3>Falling Detection - YOLOv8m</h3>
-
-<table>
-  <tr>
-    <th>Metric</th>
-    <th>Result</th>
-  </tr>
-  <tr>
-    <td>Precision</td>
-    <td>0.768</td>
-  </tr>
-  <tr>
-    <td>Recall</td>
-    <td>0.705</td>
-  </tr>
-  <tr>
-    <td>mAP50</td>
-    <td>0.710</td>
-  </tr>
-  <tr>
-    <td>mAP50-95</td>
-    <td>0.457</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <th>Class</th>
-    <th>mAP50</th>
-    <th>mAP50-95</th>
-  </tr>
-  <tr>
-    <td>Fall</td>
-    <td>0.686</td>
-    <td>0.430</td>
-  </tr>
-  <tr>
-    <td>No-fall</td>
-    <td>0.734</td>
-    <td>0.483</td>
-  </tr>
-</table>
-
-<h3>Violence Detection</h3>
-
-<table>
-  <tr>
-    <th>Metric</th>
-    <th>Result</th>
-  </tr>
-  <tr>
-    <td>Recall</td>
-    <td>0.949</td>
-  </tr>
-  <tr>
-    <td>False Positive Rate</td>
-    <td>0.101</td>
-  </tr>
-  <tr>
-    <td>AUC</td>
-    <td>0.977</td>
-  </tr>
-  <tr>
-    <td>F1-score</td>
-    <td>0.930</td>
-  </tr>
-</table>
-
-<h2>Tools and Technologies</h2>
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img alt="YOLO" src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge"/>
-  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer_Vision-007ACC?style=for-the-badge"/>
-  <img alt="Deep Learning" src="https://img.shields.io/badge/Deep_Learning-6A1B9A?style=for-the-badge"/>
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-</p>
-
-<h2>Development Methodology</h2>
-
-<ol>
-  <li><strong>Data Collection:</strong> Gathering image and video datasets for the three detection tasks.</li>
-  <li><strong>Data Preparation:</strong> Organizing datasets and preparing them for the required computer vision tasks.</li>
-  <li><strong>Data Analysis:</strong> Exploring the datasets and reviewing their labels and distributions.</li>
-  <li><strong>Data Preprocessing:</strong> Preparing images and video data for model training and inference.</li>
-  <li><strong>Model Development:</strong> Developing the fire, violence, and falling detection modules.</li>
-  <li><strong>Model Training:</strong> Training the applicable models and monitoring their performance.</li>
-  <li><strong>Model Evaluation:</strong> Measuring performance using suitable evaluation metrics.</li>
-  <li><strong>System Integration:</strong> Connecting the detection modules with the web application and Telegram alerts.</li>
-  <li><strong>Testing:</strong> Testing the system using image and video inputs.</li>
-  <li><strong>Deployment Preparation:</strong> Preparing the system components for practical use.</li>
-</ol>
-
-<h2>How to Use</h2>
-
-<h3>Explore the Repository</h3>
-
-<p>
-Browse the repository files to access the project documentation, source code, datasets, and model-related files.
-</p>
-
-<h3>Run the Project</h3>
-
-<p>
-Open the relevant project files and follow the setup instructions provided with each module.
-</p>
-
-<p>
-Make sure the required Python packages and model files are available before running the application.
-</p>
-
-<h2>Project Outcomes</h2>
-
-<ul>
-  <li>Three computer vision detection modules.</li>
-  <li>Fire and smoke detection model.</li>
-  <li>Violence detection model.</li>
-  <li>Falling detection model.</li>
-  <li>Web application supporting image and video uploads.</li>
-  <li>Telegram alert integration.</li>
-  <li>Project source code and documentation.</li>
-</ul>
-
-<h2>Project Link</h2>
-
-<ul>
-  <li><a href="https://drive.google.com/drive/folders/1nJA8oBAAJ-Ir63alAvJKUeM3un5LP371?usp=drive_link">Google Drive Folder</a></li>
-</ul>
-
-<h2>LinkedIn Profiles</h2>
-
-<ul>
-  <li><a href="https://www.linkedin.com/in/kerolles-abo-alnasr">Kerolles Abo alnasr</a></li>
-  <li><a href="https://www.linkedin.com/in/pavly-w-4841b5337">Pavly Wageh</a></li>
-  <li><a href="https://www.linkedin.com/in/peter-ehab-2419282a9">Peter Ehap</a></li>
-  <li><a href="https://www.linkedin.com/in/amira-hany-525265306">Amira Hany</a></li>
-  <li><a href="https://www.linkedin.com/in/youstina-khalil-7a7b17255">Youstina Khalil</a></li>
-</ul>
